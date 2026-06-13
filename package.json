@@ -1,0 +1,26 @@
+{
+  "name": "restaurant-ai",
+  "version": "1.0.0",
+  "description": "Restaurant AI receptionist - Phase 1",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "kokoro-js": "^1.2.1",
+    "msedge-tts": "^2.0.5",
+    "twilio": "^6.0.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.5",
+    "@types/twilio": "^3.19.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
